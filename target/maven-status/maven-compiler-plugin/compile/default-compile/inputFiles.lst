@@ -1,0 +1,10 @@
+C:\Users\Admin\Desktop\DTO\src\main\java\com\ejemplo\tareas\repository\TareaRepository.java
+C:\Users\Admin\Desktop\DTO\src\main\java\com\ejemplo\tareas\entity\Tarea.java
+C:\Users\Admin\Desktop\DTO\src\main\java\com\ejemplo\tareas\TareasApplication.java
+C:\Users\Admin\Desktop\DTO\src\main\java\com\ejemplo\tareas\dto\TareaRequestDTO.java
+C:\Users\Admin\Desktop\DTO\src\main\java\com\ejemplo\tareas\exception\ResourceNotFoundException.java
+C:\Users\Admin\Desktop\DTO\src\main\java\com\ejemplo\tareas\dto\TareaResponseDTO.java
+C:\Users\Admin\Desktop\DTO\src\main\java\com\ejemplo\tareas\exception\DuplicateResourceException.java
+C:\Users\Admin\Desktop\DTO\src\main\java\com\ejemplo\tareas\exception\GlobalExceptionHandler.java
+C:\Users\Admin\Desktop\DTO\src\main\java\com\ejemplo\tareas\controller\TareaController.java
+C:\Users\Admin\Desktop\DTO\src\main\java\com\ejemplo\tareas\service\TareaService.java

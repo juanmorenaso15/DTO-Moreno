@@ -1,0 +1,12 @@
+com\ejemplo\tareas\controller\TareaController.class
+com\ejemplo\tareas\entity\Tarea.class
+com\ejemplo\tareas\exception\GlobalExceptionHandler.class
+com\ejemplo\tareas\dto\TareaRequestDTO.class
+com\ejemplo\tareas\exception\ResourceNotFoundException.class
+com\ejemplo\tareas\repository\TareaRepository.class
+com\ejemplo\tareas\dto\TareaResponseDTO$TareaResponseDTOBuilder.class
+com\ejemplo\tareas\dto\TareaRequestDTO$TareaRequestDTOBuilder.class
+com\ejemplo\tareas\service\TareaService.class
+com\ejemplo\tareas\dto\TareaResponseDTO.class
+com\ejemplo\tareas\exception\DuplicateResourceException.class
+com\ejemplo\tareas\TareasApplication.class
